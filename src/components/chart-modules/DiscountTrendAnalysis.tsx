@@ -1,0 +1,1 @@
+export const DiscountTrend = () => <div />;
